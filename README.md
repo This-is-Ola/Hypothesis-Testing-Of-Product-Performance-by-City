@@ -31,7 +31,6 @@ The central question is:
 
 ## 4. Dataset
 
-- **Source:** `supermarket_sales.csv`
 - **Total observations:** 1,000 transactions
 - **Key variables:** Product line, City, Gender, Quantity, Total, Rating.
 
